@@ -34,7 +34,15 @@ h2{font-size:1.6rem;margin:0 0 20px;color:var(--gold)}
 .steps li::before{content:counter(s);position:absolute;right:16px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#222;display:grid;place-items:center;font-weight:700}
 footer{padding:40px 0 60px;text-align:center;color:var(--mute)}
 .float{position:fixed;left:18px;bottom:18px;background:var(--acc);color:#04210f;padding:12px 20px;border-radius:30px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px #0006}
-@media(max-width:600px){h1{font-size:1.7rem}}
+.project{background:var(--card);border-radius:18px;padding:24px;margin-top:18px}
+.project h3{margin:0 0 6px;font-size:1.25rem}
+.project .sub{color:var(--mute);margin:0 0 4px}
+.chapters{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin:18px 0 6px}
+.chapter{margin:0}
+.chapter video{width:100%;aspect-ratio:16/9;border-radius:14px;background:#000;display:block;border:1px solid #24333f}
+.chapter .cap{margin:8px 0 0;font-size:.92rem;font-weight:700;color:var(--ink)}
+.chapter .cap span{color:var(--mute);font-weight:400}
+@media(max-width:640px){h1{font-size:1.7rem}.project{padding:16px}.chapters{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -65,8 +73,19 @@ footer{padding:40px 0 60px;text-align:center;color:var(--mute)}
 <div class="grid">
 <div class="card"><h3>كرتون «غريب والتعامل العجيب»</h3><p>سلسلة من 11 حلقة وفيلم كامل على قناة الأكاديمية.</p><p style="margin-top:14px"><a class="btn wa" style="margin:0" href="https://www.youtube.com/playlist?list=PLxgB3l3rv0BANAfTBhvhNstRs-uqYfJUo" target="_blank" rel="noopener">شاهد الحلقات</a></p><p style="margin-top:14px"><a class="btn wa" style="margin:0" href="https://www.youtube.com/watch?v=H0tyIhwrMa8" target="_blank" rel="noopener">شاهد الفيلم كامل</a></p></div>
 <div class="card"><h3>كرتون «لبيب والتعامل النجيب»</h3><p>سلسلة حلقات كرتون للأطفال على قناة الأكاديمية.</p><p style="margin-top:14px"><a class="btn wa" style="margin:0" href="https://www.youtube.com/playlist?list=PLxgB3l3rv0BBoJ5Qaohg_S22RnxCRwXPf" target="_blank" rel="noopener">شاهد الحلقات</a></p></div>
-<div class="card"><h3>رحلة اكتشاف</h3><p>مونتاج ومونتاج صوتي (SFX) وكومبوزيتنج، ومشاركة في تحريك بعض مشاهد الفصل الأول.</p><ul class="credit"><li>أكاديمية المتدبر</li><li>مؤلف القصص: دكتور شريف طه يونس</li><li>تصميمات: مكتب التصميم لمعهد العلم والعمل</li><li>تحريك: أ/<strong>محمود الأسطح</strong>، ا/عبدالله السيد، م/دعاء صلاح</li><li>كومبوزيتنج و SFX و editing: <strong>محمود الأسطح</strong></li><li><a href="https://www.youtube.com/channel/UCYWrwtr-Usp0ql3jpZ8VBZA" target="_blank" rel="noopener">قناة الأكاديمية على يوتيوب</a></li></ul></div>
+
 </div>
+<article class="project">
+<h3>رحلة اكتشاف — ما يقدمه القرآن لنا</h3>
+<p class="sub">سلسلة كرتون تعليمي للأطفال من <strong>أكاديمية المتدبر</strong>: أربع حلقات كاملة، شخصيات ثابتة وكلام متزامن مع الصوت. اشتغلت على مونتاج ومونتاج صوتي (SFX) وكومبوزيتنج، ومشاركة في تحريك بعض مشاهد الفصل الأول.</p>
+<ul class="credit"><li>أكاديمية المتدبر</li><li>مؤلف القصص: دكتور شريف طه يونس</li><li>تصميمات: مكتب التصميم لمعهد العلم والعمل</li><li>تحريك: أ/<strong>محمود الأسطح</strong>، ا/عبدالله السيد، م/دعاء صلاح</li><li>كومبوزيتنج و SFX و editing: <strong>محمود الأسطح</strong></li><li><a href="https://www.youtube.com/channel/UCYWrwtr-Usp0ql3jpZ8VBZA" target="_blank" rel="noopener">قناة الأكاديمية على يوتيوب</a></li></ul>
+<div class="chapters">
+<figure class="chapter"><video controls playsinline preload="metadata" poster="assets/rehla/ch-1.jpg"><source src="assets/rehla/ch-1.mp4" type="video/mp4">المتصفح بتاعك مش بيدعم تشغيل الفيديو.</video><figcaption class="cap">الفصل الأول <span>· 2:06</span></figcaption></figure>
+<figure class="chapter"><video controls playsinline preload="metadata" poster="assets/rehla/ch-2.jpg"><source src="assets/rehla/ch-2.mp4" type="video/mp4">المتصفح بتاعك مش بيدعم تشغيل الفيديو.</video><figcaption class="cap">الفصل الثاني <span>· 2:12</span></figcaption></figure>
+<figure class="chapter"><video controls playsinline preload="metadata" poster="assets/rehla/ch-3.jpg"><source src="assets/rehla/ch-3.mp4" type="video/mp4">المتصفح بتاعك مش بيدعم تشغيل الفيديو.</video><figcaption class="cap">الفصل الثالث <span>· 2:11</span></figcaption></figure>
+<figure class="chapter"><video controls playsinline preload="metadata" poster="assets/rehla/ch-4.jpg"><source src="assets/rehla/ch-4.mp4" type="video/mp4">المتصفح بتاعك مش بيدعم تشغيل الفيديو.</video><figcaption class="cap">الفصل الرابع <span>· 2:14</span></figcaption></figure>
+</div>
+</article>
 <p style="color:var(--mute)">مقاطع قصيرة من الأعمال تُضاف قريبًا. كلمني على واتساب وأبعتلك أمثلة.</p>
 </div></section>
 
